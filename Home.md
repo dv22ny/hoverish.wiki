@@ -2,7 +2,10 @@ Welcome to the hoverish wiki!
 
 If you're confused on how to use/install this theme, follow the steps below:
 
-# If you have BetterDiscord 
+## Table of Contents:
+[If you have BetterDiscord](https://github.com/dv22ny/hoverish/wiki#if-you-have-betterdiscord)
+
+[If you don't have BetterDiscord](https://github.com/dv22ny/hoverish/wiki#if-you-dont-have-betterdiscord)
 
 1. Open your Discord Settings, scroll down, and click themes. 
 
