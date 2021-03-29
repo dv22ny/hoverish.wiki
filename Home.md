@@ -7,6 +7,8 @@ If you're confused on how to use/install this theme, follow the steps below:
 
 [If you don't have BetterDiscord](https://github.com/dv22ny/hoverish/wiki#if-you-dont-have-betterdiscord)
 
+# If you have BetterDiscord
+
 1. Open your Discord Settings, scroll down, and click themes. 
 
 2. You will see a button that says "Open theme folder" and it should open up an explorer/finder window.
